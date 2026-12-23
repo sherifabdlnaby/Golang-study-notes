@@ -1,5 +1,7 @@
 # Go - Golang quick intro study notes. 📝💨
 
+<img src="assets/icon.svg" width="128" alt="Golang-study-notes icon">
+
 This is my study notes for Golang. It is a quick intro/guide to start with golang if you have prior programming experience.
 
 ## Table of content
